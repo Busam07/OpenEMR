@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-02T06:57:11 BST" name="Suite" finished-at="2025-09-02T06:57:56 BST" duration-ms="44710">
+    <groups>
+    </groups>
+    <test started-at="2025-09-02T06:57:11 BST" name="Test" finished-at="2025-09-02T06:57:56 BST" duration-ms="44710">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:11 BST" name="setUp" finished-at="2025-09-02T06:57:15 BST" duration-ms="3225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:15 BST" name="testValidLogin" finished-at="2025-09-02T06:57:21 BST" duration-ms="6836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:21 BST" name="tearDown" finished-at="2025-09-02T06:57:22 BST" duration-ms="270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:22 BST" name="setUp" finished-at="2025-09-02T06:57:24 BST" duration-ms="2155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:2, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:24 BST" name="testInvalidLogin" finished-at="2025-09-02T06:57:25 BST" duration-ms="1406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2ed3b1f5]" started-at="2025-09-02T06:57:25 BST" name="tearDown" finished-at="2025-09-02T06:57:26 BST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.PatientRegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PatientRegistrationTest@3383649e]" started-at="2025-09-02T06:57:26 BST" name="setUp" finished-at="2025-09-02T06:57:28 BST" duration-ms="2287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPatientRegistrationPageOpens()[pri:3, instance:tests.PatientRegistrationTest@3383649e]" started-at="2025-09-02T06:57:28 BST" name="verifyPatientRegistrationPageOpens" finished-at="2025-09-02T06:57:46 BST" duration-ms="17770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPatientRegistrationPageOpens -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PatientRegistrationTest@3383649e]" started-at="2025-09-02T06:57:46 BST" name="tearDown" finished-at="2025-09-02T06:57:46 BST" duration-ms="297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PatientRegistrationTest -->
+      <class name="tests.ptient_Search">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ptient_Search@741b3bc3]" started-at="2025-09-02T06:57:46 BST" name="setUp" finished-at="2025-09-02T06:57:48 BST" duration-ms="2380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="patient_details()[pri:4, instance:tests.ptient_Search@741b3bc3]" started-at="2025-09-02T06:57:48 BST" name="patient_details" finished-at="2025-09-02T06:57:56 BST" duration-ms="7513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patient_details -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ptient_Search@741b3bc3]" started-at="2025-09-02T06:57:56 BST" name="tearDown" finished-at="2025-09-02T06:57:56 BST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ptient_Search -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

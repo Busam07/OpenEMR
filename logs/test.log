@@ -1,0 +1,26 @@
+2025-09-02 06:33:46 INFO  TestListener:42 - ==== Test Suite Started ====
+2025-09-02 06:33:50 INFO  TestListener:15 - STARTING TEST: testValidLogin
+2025-09-02 06:33:50 INFO  PatientRegistrationTest:14 - valid login Test
+2025-09-02 06:33:56 INFO  TestListener:20 - PASSED TEST: testValidLogin
+2025-09-02 06:33:58 INFO  TestListener:15 - STARTING TEST: testInvalidLogin
+2025-09-02 06:33:58 INFO  PatientRegistrationTest:25 - Invalid login Test
+2025-09-02 06:34:00 INFO  TestListener:20 - PASSED TEST: testInvalidLogin
+2025-09-02 06:34:02 INFO  TestListener:15 - STARTING TEST: verifyPatientRegistrationPageOpens
+2025-09-02 06:34:02 INFO  PatientRegistrationTest:18 - Starting Patient Registration Test
+2025-09-02 06:34:20 INFO  TestListener:20 - PASSED TEST: verifyPatientRegistrationPageOpens
+2025-09-02 06:34:23 INFO  TestListener:15 - STARTING TEST: patient_details
+2025-09-02 06:34:23 INFO  PatientRegistrationTest:19 - Search patient Test
+2025-09-02 06:34:31 INFO  TestListener:20 - PASSED TEST: patient_details
+2025-09-02 06:34:31 INFO  TestListener:47 - ==== Test Suite Finished ====
+2025-09-02 06:41:14 INFO  PatientRegistrationTest:14 - valid login Test
+2025-09-02 06:41:24 INFO  PatientRegistrationTest:25 - Invalid login Test
+2025-09-02 06:41:28 INFO  PatientRegistrationTest:18 - Starting Patient Registration Test
+2025-09-02 06:41:48 INFO  PatientRegistrationTest:19 - Search patient Test
+2025-09-02 06:50:16 INFO  PatientRegistrationTest:14 - valid login Test
+2025-09-02 06:50:25 INFO  PatientRegistrationTest:25 - Invalid login Test
+2025-09-02 06:50:29 INFO  PatientRegistrationTest:18 - Starting Patient Registration Test
+2025-09-02 06:50:47 INFO  PatientRegistrationTest:19 - Search patient Test
+2025-09-02 06:57:15 INFO  PatientRegistrationTest:14 - valid login Test
+2025-09-02 06:57:24 INFO  PatientRegistrationTest:25 - Invalid login Test
+2025-09-02 06:57:28 INFO  PatientRegistrationTest:18 - Starting Patient Registration Test
+2025-09-02 06:57:48 INFO  PatientRegistrationTest:19 - Search patient Test

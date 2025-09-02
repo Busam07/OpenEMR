@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-02T06:14:52 BST" name="Surefire suite" finished-at="2025-09-02T06:15:27 BST" duration-ms="35045">
+    <groups>
+    </groups>
+    <test started-at="2025-09-02T06:14:52 BST" name="Surefire test" finished-at="2025-09-02T06:15:27 BST" duration-ms="35045">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:14:52 BST" name="setUp" finished-at="2025-09-02T06:14:56 BST" duration-ms="4189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:14:56 BST" name="testValidLogin" finished-at="2025-09-02T06:15:03 BST" duration-ms="6448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:15:03 BST" name="tearDown" finished-at="2025-09-02T06:15:03 BST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:15:03 BST" name="setUp" finished-at="2025-09-02T06:15:05 BST" duration-ms="2117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:2, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:15:05 BST" name="testInvalidLogin" finished-at="2025-09-02T06:15:07 BST" duration-ms="1334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@3c22fc4c]" started-at="2025-09-02T06:15:07 BST" name="tearDown" finished-at="2025-09-02T06:15:07 BST" duration-ms="281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.PatientRegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PatientRegistrationTest@7e0b85f9]" started-at="2025-09-02T06:15:07 BST" name="setUp" finished-at="2025-09-02T06:15:09 BST" duration-ms="1821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPatientRegistrationPageOpens()[pri:3, instance:tests.PatientRegistrationTest@7e0b85f9]" started-at="2025-09-02T06:15:09 BST" name="verifyPatientRegistrationPageOpens" finished-at="2025-09-02T06:15:27 BST" duration-ms="18171" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPatientRegistrationPageOpens -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PatientRegistrationTest@7e0b85f9]" started-at="2025-09-02T06:15:27 BST" name="tearDown" finished-at="2025-09-02T06:15:27 BST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PatientRegistrationTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
